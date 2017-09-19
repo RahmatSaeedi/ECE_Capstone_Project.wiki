@@ -1,1 +1,2 @@
-Welcome to the ECE_Capstone_Project wiki!
+Welcome to the group 👍 
+We first need to get comfortable using GitHub, so let's watch some videos on it and try different mischiefs ...
